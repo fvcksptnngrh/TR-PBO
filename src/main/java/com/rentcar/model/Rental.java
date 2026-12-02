@@ -16,6 +16,23 @@ public class Rental {
     private int lamaHari;
     private BigDecimal totalBiaya;
     private String status;
+
+    public Rental() {
+    }
+
+    public Rental(int id, int kendaraanId, int pelangganId, LocalDate tanggalSewa,
+                  LocalDate tanggalRencanaKembali, LocalDate tanggalKembali,
+                  int lamaHari, BigDecimal totalBiaya, String status) {
+        this.id = id;
+        this.kendaraanId = kendaraanId;
+        this.pelangganId = pelangganId;
+        this.tanggalSewa = tanggalSewa;
+        this.tanggalRencanaKembali = tanggalRencanaKembali;
+        this.tanggalKembali = tanggalKembali;
+        this.lamaHari = lamaHari;
+        this.totalBiaya = totalBiaya;
+        this.status = status;
+    }
     public int getId() { return id; }
     public void setId(int id) { this.id = id; }
     public int getKendaraanId() { return kendaraanId; }

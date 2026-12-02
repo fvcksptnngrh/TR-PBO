@@ -25,6 +25,9 @@ public final class Ui {
         JTable table = new JTable(model);
         table.setRowHeight(27);
         table.setSelectionMode(ListSelectionModel.SINGLE_SELECTION);
+        table.setAutoCreateRowSorter(true);
+        table.setSelectionBackground(new Color(210, 225, 245));
+        table.setSelectionForeground(Color.BLACK);
         table.setShowGrid(true);
         table.setGridColor(new Color(150, 150, 150));
         table.setIntercellSpacing(new Dimension(1, 1));
@@ -33,6 +36,9 @@ public final class Ui {
         table.getTableHeader().setFont(new Font("Arial", Font.BOLD, 12));
         table.getTableHeader().setBorder(BorderFactory.createLineBorder(new Color(120, 120, 120)));
         return table;
+    }
+    public static void errorMessage(Component parent, String message) {
+        JOptionPane.showMessageDialog(parent, message, "Terjadi Kesalahan", JOptionPane.ERROR_MESSAGE);
     }
     public static void error(Component parent, Exception exception) { String message = exception instanceof SQLIntegrityConstraintViolationException ? "Data tidak dapat dihapus atau plat nomor sudah digunakan oleh data lain." : exception.getMessage(); if (message == null || message.isBlank()) message = "Operasi tidak dapat diproses. Silakan coba lagi."; JOptionPane.showMessageDialog(parent, message, "Terjadi Kesalahan", JOptionPane.ERROR_MESSAGE); }
 }
