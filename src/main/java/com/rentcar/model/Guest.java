@@ -1,0 +1,2 @@
+package com.rentcar.model;
+public class Guest { private int id; private String nama,noHp,alamat; public Guest(){} public Guest(int i,String n,String h,String a){id=i;nama=n;noHp=h;alamat=a;} public int getId(){return id;} public void setId(int v){id=v;} public String getNama(){return nama;} public void setNama(String v){nama=v;} public String getNoHp(){return noHp;} public void setNoHp(String v){noHp=v;} public String getAlamat(){return alamat;} public void setAlamat(String v){alamat=v;} public String toString(){return nama+" - "+noHp;} }

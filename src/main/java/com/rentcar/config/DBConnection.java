@@ -6,7 +6,7 @@ import java.sql.SQLException;
 
 /** Encapsulation: konfigurasi koneksi disembunyikan dalam field private. */
 public final class DBConnection {
-    private static final String URL = "jdbc:mysql://localhost:3306/db_rentcar?useSSL=false&serverTimezone=Asia/Jakarta";
+    private static final String URL = "jdbc:mysql://localhost:3306/db_hotel?useSSL=false&serverTimezone=Asia/Jakarta";
     private static final String USER = "root";
     private static final String PASSWORD = "";
 
